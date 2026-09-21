@@ -64,7 +64,7 @@ O objetivo é automatizar tarefas de análise de logs de forma rápida e eficien
 
 <p align="center">
   Lucas Benfatti <br>
-  📍 Santos - SP
+  📍 SP - Brasil
 </p>
 
 ---
